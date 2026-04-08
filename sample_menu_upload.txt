@@ -1,0 +1,24 @@
+PIZZA PALACE - SAMPLE MENU
+
+STARTERS
+- Garlic Bread | $4.99
+- Caesar Salad | $7.50
+- Bruschetta | $6.00
+
+MAINS
+- Margherita Pizza | $12.00
+- Pepperoni Pizza | $14.00
+- BBQ Chicken Pizza | $15.50
+- Spaghetti Bolognese | $13.00
+- Penne Arrabbiata | $11.00
+
+DESSERTS
+- Tiramisu | $6.50
+- Chocolate Lava Cake | $7.00
+- Gelato (2 scoops) | $4.50
+
+DRINKS
+- Soft Drinks | $2.50
+- Fresh Lemonade | $3.50
+- House Wine (glass) | $8.00
+- Sparkling Water | $2.00
